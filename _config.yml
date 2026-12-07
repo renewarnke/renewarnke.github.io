@@ -18,7 +18,7 @@ hero:
   headline: "IT, die zu Ihrem Betrieb passt"
   subline: "Kein anonymes Systemhaus, sondern ein Ansprechpartner von nebenan. Ich helfe kleinen Betrieben, Handwerkern und Familienunternehmen bei Backup, Datenschutz und sicherer IT — verständlich erklärt und ohne unnötige Komplexität."
   cta_label: "Kostenlosen IT-Check anfragen"
-  cta_url: "#it-check"
+  cta_url: "#contact"
 
 # Footer
 footer:
