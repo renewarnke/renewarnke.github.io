@@ -5,8 +5,6 @@
   detail: Dateien, Kalender, Kontakte
 - name: Collabora Online
   detail: Dokumente, Tabellen, Präsentationen
-- name: Hetzner / ovhCloud
-  detail: Europäisches Cloud-Hosting
 - name: WireGuard
   detail: VPN & sicherer Zugang
 - name: Tailscale
@@ -17,7 +15,5 @@
   detail: Netzwerk & Routing
 - name: Proton
   detail: E-Mail & Speicher mit Fokus auf Privatsphäre
-- name: Microsoft Azure
-  detail: Public Cloud Plattform
 - name: Microsoft 365
   detail: Produktivität & Zusammenarbeit
